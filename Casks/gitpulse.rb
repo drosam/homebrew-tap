@@ -2,8 +2,8 @@
 # The release workflow rewrites `version` and `sha256` in the tap on each stable tag
 # (tap GitHub App token, see CONTRIBUTING.md).
 cask "gitpulse" do
-  version "0.1.0"
-  sha256 "b1cad63d94a2ec4d7578719efad30ecc75ca7ff25e34ecf8211b9021b4e9f66d"
+  version "0.2.0"
+  sha256 "dd448757dd93329d3f1b3b863a78b12dc8f6f3f832b40d9824d69bb07c4c47ef"
 
   url "https://github.com/drosam/gitpulse/releases/download/v#{version}/GitPulse-#{version}.zip"
   name "GitPulse"
